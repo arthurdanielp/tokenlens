@@ -1,0 +1,4 @@
+{
+  "example-A": {"encoding":"cl100k_base","input":1.25,"output":3},
+  "example-B": {"encoding":"cl100k_base","input":2,"output":2}
+}

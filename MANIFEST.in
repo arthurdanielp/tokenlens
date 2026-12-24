@@ -1,0 +1,4 @@
+include README.pt-BR.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include examples/chat.json
+include examples/input.txt
+include examples/prices.json
